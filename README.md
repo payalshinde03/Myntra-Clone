@@ -9,4 +9,4 @@ Myntra is an e-commerce website where people can buy from wide range of products
 
 ## Demo  🎥
 
-- Deployed Link:- [Enjoy the Experience](https://clone-of-myntra.netlify.app/)
+- Deployed Link:- [Enjoy the Experience](https://clothes-clone.netlify.app/)
